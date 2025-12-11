@@ -1,0 +1,30 @@
+{
+	"name": "hardhat-spdx-silencer",
+	"version": "1.0.1",
+	"description": "Make Hardhat shut up the SPDX license identifiers warnings",
+	"license": "ISC",
+	"author": "0xCryptoMag",
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist",
+		"src"
+	],
+	"scripts": {
+		"build": "tsc"
+	},
+	"dependencies": {
+		"hardhat": "^3.0.15"
+	},
+	"devDependencies": {
+		"@types/node": "^24.10.1",
+		"typescript": "^5.9.3"
+	}
+}
